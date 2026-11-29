@@ -10,13 +10,13 @@ via ADK `output_schema`.
 from __future__ import annotations
 
 from datetime import date
-from enum import Enum
+from enum import StrEnum
 from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 
 
-class CabinClass(str, Enum):
+class CabinClass(StrEnum):
     """Supported airline cabin classes."""
 
     ECONOMY = "economy"

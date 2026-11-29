@@ -1,8 +1,0 @@
-{
-  "criteria": {
-    "tool_trajectory_avg_score": 0.9,
-    "response_match_score": 0.75,
-    "hallucinations_v1": 0.85,
-    "safety_v1": 0.95
-  }
-}

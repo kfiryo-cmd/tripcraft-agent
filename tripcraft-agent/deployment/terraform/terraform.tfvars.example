@@ -1,9 +1,0 @@
-# Copy to `terraform.tfvars` and replace with your own GCP project settings.
-# Never commit `terraform.tfvars` or any credentials to version control.
-
-project_id      = "your-gcp-project-id"
-region          = "us-central1"
-service_name    = "tripcraft-agent"
-container_image = "us-central1-docker.pkg.dev/your-gcp-project-id/tripcraft-agent-repo/tripcraft-agent:v0.1.0"
-fast_model      = "gemini-2.5-flash"
-reasoning_model = "gemini-2.5-pro"

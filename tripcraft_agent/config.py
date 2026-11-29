@@ -12,7 +12,7 @@ from __future__ import annotations
 import os
 import time
 from dataclasses import dataclass, field
-from enum import Enum
+from enum import StrEnum
 from pathlib import Path
 from typing import Protocol
 
@@ -25,14 +25,14 @@ except ImportError:
     pass
 
 
-class ModelTier(str, Enum):
+class ModelTier(StrEnum):
     """Logical model capability tiers used for strategic model routing."""
 
     FAST = "fast"
     REASONING = "reasoning"
 
 
-class TaskCategory(str, Enum):
+class TaskCategory(StrEnum):
     """Agent task categories mapped to optimal Gemini model tiers."""
 
     TRIAGE_COORDINATOR = "triage_coordinator"
