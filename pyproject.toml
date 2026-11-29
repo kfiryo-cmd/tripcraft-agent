@@ -12,7 +12,7 @@ license = { text = "Apache-2.0" }
 authors = [{ name = "TripCraft Contributors" }]
 keywords = ["google-adk", "ai-agents", "multi-agent", "agentops", "opentelemetry", "vertex-ai"]
 dependencies = [
-    "google-adk[eval,database]>=1.15.0",
+    "google-adk[eval]>=1.15.0",
     "google-genai>=1.20.0",
     "pydantic>=2.9.0",
     "pydantic-settings>=2.6.0",
@@ -56,8 +56,12 @@ line-length = 100
 select = ["E", "F", "I", "UP", "B", "SIM", "W"]
 ignore = ["E501"]
 
+[tool.ruff.lint.isort]
+known-first-party = ["tripcraft_agent", "evals"]
+
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
+pythonpath = ["."]
 testpaths = ["tests"]
 addopts = "-v --tb=short"
 

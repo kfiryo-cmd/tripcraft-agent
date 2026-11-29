@@ -11,6 +11,11 @@ from typing import Any
 
 from pydantic import ValidationError
 
+from tripcraft_agent.data.catalog import (
+    CITY_TO_AIRPORTS,
+    SUPPORTED_AIRPORTS,
+    SYNTHETIC_FLIGHTS,
+)
 from tripcraft_agent.models.schemas import (
     CabinClass,
     FlightFareRulesOutput,
@@ -18,11 +23,6 @@ from tripcraft_agent.models.schemas import (
     FlightSearchInput,
     FlightSearchOutput,
     GuidedToolError,
-)
-from tripcraft_agent.data.catalog import (
-    CITY_TO_AIRPORTS,
-    SUPPORTED_AIRPORTS,
-    SYNTHETIC_FLIGHTS,
 )
 
 

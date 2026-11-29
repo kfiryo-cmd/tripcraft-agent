@@ -7,6 +7,7 @@ from typing import Any
 
 from pydantic import ValidationError
 
+from tripcraft_agent.data.catalog import SYNTHETIC_HOTELS
 from tripcraft_agent.models.schemas import (
     CancellationPolicyOutput,
     GuidedToolError,
@@ -14,7 +15,6 @@ from tripcraft_agent.models.schemas import (
     HotelSearchInput,
     HotelSearchOutput,
 )
-from tripcraft_agent.data.catalog import SYNTHETIC_HOTELS
 
 
 def search_boutique_and_chain_hotels(

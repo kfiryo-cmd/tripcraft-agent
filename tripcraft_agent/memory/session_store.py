@@ -22,8 +22,8 @@ from pathlib import Path
 from typing import Any
 
 from tripcraft_agent.config import TripCraftSettings, settings
-from tripcraft_agent.observability.tracing import start_span
 from tripcraft_agent.data.catalog import CURATED_DESTINATION_GUIDES
+from tripcraft_agent.observability.tracing import start_span
 
 VECTOR_DIMENSIONS = 128
 _TOKEN_RE = re.compile(r"[a-z0-9]{2,}")

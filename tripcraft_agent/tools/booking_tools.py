@@ -17,6 +17,7 @@ from google.adk.tools import FunctionTool, ToolContext
 from pydantic import ValidationError
 
 from tripcraft_agent.config import settings
+from tripcraft_agent.data.catalog import SYNTHETIC_FLIGHTS, SYNTHETIC_HOTELS
 from tripcraft_agent.memory.async_memory import get_memory_consolidator
 from tripcraft_agent.models.schemas import (
     BookingReceipt,
@@ -27,7 +28,6 @@ from tripcraft_agent.models.schemas import (
     TravelerPreferenceInput,
 )
 from tripcraft_agent.observability.pii_redactor import get_pii_redactor
-from tripcraft_agent.data.catalog import SYNTHETIC_FLIGHTS, SYNTHETIC_HOTELS
 
 
 class SyntheticBookingLedger:
